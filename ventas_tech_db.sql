@@ -1,3 +1,9 @@
+
+ -- Posicionarse en la base creada
+USE Ventas_Tech_DB;
+GO
+
+
 -- SECCIÓN 1: DROP TABLES
 DROP TABLE IF EXISTS ventas;
 DROP TABLE IF EXISTS productos;
@@ -85,3 +91,7 @@ INSERT INTO categorias (id_categoria, nombre_categoria, descripcion) VALUES
 SELECT * FROM clientes;     -- esperado: 5 filas
 SELECT * FROM productos;    -- esperado: 6 filas
 SELECT * FROM ventas;       -- esperado: 10 filas
+
+SELECT COLUMN_NAME 
+FROM INFORMATION_SCHEMA.COLUMNS 
+WHERE TABLE_NAME = 'ventas';
